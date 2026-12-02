@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arapolish | Polish for Arabic speakers</title>
+<meta name="description" content="Learn Polish from A1 to B1 with explanations in Arabic. Real Polish voices, photo translator, B1 exam practice. No ads, no account.">
+<link rel="icon" href="">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@800&family=Fraunces:opsz,wght@9..144,600&family=Inter:wght@500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --blue: #1f4fbf;
+    --blue-deep: #173d99;
+    --gold: #f5b82e;
+    --ink: #10244f;
+    --paper: #ffffff;
+    --mist: #cfdcff;
+    --teal: #1fb7a6;
+    --coral: #f05a70;
+  }
+  * { box-sizing: border-box; margin: 0; }
+  html, body { min-height: 100%; }
+  body {
+    font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    color: var(--paper);
+    background: var(--blue);
+    display: flex;
+    justify-content: center;
+    padding: 0 20px;
+    overflow-x: hidden;
+  }
+  /* the big pale disc from the store graphic, bleeding off the left edge */
+  body::before {
+    content: "";
+    position: fixed;
+    width: 120vmax; height: 120vmax;
+    left: -75vmax; top: -30vmax;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.07);
+    pointer-events: none;
+  }
+  main {
+    position: relative;
+    width: 100%;
+    max-width: 420px;
+    padding: 56px 0 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+  .icon {
+    width: 112px; height: 112px;
+    border-radius: 26px;
+    box-shadow: 0 14px 30px rgba(8, 25, 70, 0.35);
+  }
+  h1 {
+    margin-top: 26px;
+    font-family: "Cairo", "Segoe UI", Tahoma, sans-serif;
+    font-weight: 800;
+    font-size: 44px;
+    line-height: 1.15;
+  }
+  .brand {
+    margin-top: 6px;
+    font-family: "Fraunces", Georgia, serif;
+    font-weight: 600;
+    font-size: 21px;
+    color: var(--gold);
+    letter-spacing: 0.01em;
+  }
+  .line {
+    margin-top: 18px;
+    font-size: 16px;
+    line-height: 1.5;
+    color: var(--mist);
+    max-width: 320px;
+  }
+  .stores {
+    margin-top: 34px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+  .store {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 0 22px;
+    min-height: 64px;
+    border-radius: 18px;
+    background: var(--paper);
+    color: var(--ink);
+    text-decoration: none;
+    text-align: left;
+    box-shadow: 0 8px 20px rgba(8, 25, 70, 0.22);
+    transition: transform .15s ease, box-shadow .15s ease;
+  }
+  .store:hover { transform: translateY(-2px); box-shadow: 0 12px 26px rgba(8, 25, 70, 0.3); }
+  .store:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+  .store svg { flex: none; width: 28px; height: 28px; }
+  .store small { display: block; font-size: 12px; font-weight: 500; color: #51608a; }
+  .store strong { display: block; font-size: 19px; font-weight: 600; line-height: 1.2; }
+  .note {
+    margin-top: 28px;
+    font-size: 14px;
+    color: var(--mist);
+    line-height: 1.6;
+  }
+  .note b { color: var(--paper); font-weight: 600; }
+  .spark { position: absolute; fill: var(--gold); }
+  .spark.a { width: 22px; top: 40px; right: 6px; }
+  .spark.b { width: 14px; top: 150px; left: 4px; opacity: .7; }
+  @media (prefers-reduced-motion: reduce) { .store { transition: none; } }
+</style>
+</head>
+<body>
+<main>
+  <svg class="spark a" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0c.6 6.4 5.6 11.4 12 12-6.4.6-11.4 5.6-12 12-.6-6.4-5.6-11.4-12-12C6.4 11.4 11.4 6.4 12 0z"/></svg>
+  <svg class="spark b" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0c.6 6.4 5.6 11.4 12 12-6.4.6-11.4 5.6-12 12-.6-6.4-5.6-11.4-12-12C6.4 11.4 11.4 6.4 12 0z"/></svg>
+
+  <img class="icon" alt="Arapolish app icon" width="112" height="112" src="data:image/png;base64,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">
+<script>document.querySelector("link[rel=icon]").href=document.querySelector(".icon").src;</script>
+  <h1 lang="ar" dir="rtl">بولندي بالعربي</h1>
+  <p class="brand">Arapolish · A1 → B1</p>
+  <p class="line">Learn Polish with explanations in Arabic. Real Polish voices, photo translator and B1 exam practice.</p>
+
+  <nav class="stores" aria-label="Download Arapolish">
+    <a class="store" href="https://play.google.com/store/apps/details?id=com.arapolish.app">
+      <svg viewBox="0 0 28 28" aria-hidden="true"><path d="M5 3.2v21.6c0 .8.9 1.3 1.6.9L24.4 15c.7-.4.7-1.4 0-1.9L6.6 2.3C5.9 1.9 5 2.4 5 3.2z" fill="#1fb7a6"/><path d="M5 3.2l11.4 10.8L5 24.8z" fill="#f5b82e"/><path d="M16.4 14L5 24.8c.5.5 1.1.3 1.6-.1l12.7-7.3z" fill="#f05a70"/></svg>
+      <span><small>Get it on</small><strong>Google Play</strong></span>
+    </a>
+    <a class="store" href="https://apps.apple.com/app/id6836422987">
+      <svg viewBox="0 0 28 28" aria-hidden="true"><rect x="7" y="2" width="14" height="24" rx="3.5" fill="none" stroke="#1f4fbf" stroke-width="2.4"/><circle cx="14" cy="22" r="1.4" fill="#1f4fbf"/></svg>
+      <span><small>Download on the</small><strong>App Store</strong></span>
+    </a>
+  </nav>
+
+  <p class="note"><b>No ads. No account.</b><br>A1 is free. A2 and B1 unlock with a one-time purchase.</p>
+</main>
+</body>
+</html>
